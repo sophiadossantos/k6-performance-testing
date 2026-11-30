@@ -1,0 +1,23 @@
+name: Testes de Performance
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  performance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v7.0.1
+
+      - name: Instalar o k6
+        uses: grafana/setup-k6-action@v1.2.2
+
+      - name: Executar os testes
+        uses: grafana/run-k6-action@v1.4.0
+        with:
+          path: src/tests
