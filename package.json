@@ -1,7 +1,7 @@
 {
   "name": "k6-performance-testing",
   "version": "1.0.0",
-  "description": "Testes de performance da API JSONPlaceholder com k6",
+  "description": "Testes de performance da API QuickPizza com k6",
   "author": "Sophia dos Santos",
   "license": "MIT",
   "scripts": {

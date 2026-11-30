@@ -2,7 +2,7 @@
 
 [![Testes de Performance](https://github.com/sophiadossantos/k6-performance-testing/actions/workflows/k6.yml/badge.svg)](https://github.com/sophiadossantos/k6-performance-testing/actions/workflows/k6.yml)
 
-Testes de carga da API pública [JSONPlaceholder](https://jsonplaceholder.typicode.com) usando o [Grafana k6](https://k6.io).
+Testes de carga da API pública [QuickPizza](https://quickpizza.grafana.com) usando o [Grafana k6](https://k6.io).
 
 ## Pré-requisitos
 
@@ -29,4 +29,4 @@ O comando `ci` formata o código com Prettier, verifica a formatação e executa
 Depois da execução, os relatórios ficam em `src/output/`:
 
 - `index.html`: resumo dos resultados
-- `dashboard.html`: dashboard do k6 (gerado em execuções mais longas)
+- `dashboard.html`: dashboard do k6
